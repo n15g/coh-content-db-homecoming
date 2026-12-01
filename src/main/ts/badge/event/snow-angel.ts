@@ -3,7 +3,7 @@ import { BadgeData } from 'coh-content-db'
 export const SnowAngel: BadgeData = {
   type: 'event',
   key: 'snow-angel',
-  gameID: 'Winter2026Badge'
+  gameID: 'Winter2026Badge',
   setTitleId: [2572],
   name: 'Snow Angel',
   releaseDate: '2026-12-01',
