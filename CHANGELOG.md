@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.3.2] - 2026-12-02
+
+**Winter Event 2026**
+
+### Added
+
+- Added Snow Angel, the 2026 Winter Event login badge, and its icon ([#204](https://github.com/n15g/coh-content-db-homecoming/pull/204)).
+- Added the Candy Keeper contact with seasonal locations and linked it from 14 event badges and five invention badges.
+
+### Changed
+
+- Consolidated release instructions in a dedicated release guide.
+- Updated build dependencies and GitHub Actions pins and disabled unnecessary dependency install scripts.
+
+---
+
 ## [2.3.1] - 2026-10-08
 
 **Issue 28, Page 4**
