@@ -54,4 +54,4 @@ Other package paths are internal and are not part of the public API.
 
 # Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for development, release, and content contribution instructions.
+For development and content contributions, see [CONTRIBUTING.md](CONTRIBUTING.md). To publish a version, follow the [release guide](RELEASE.md).
