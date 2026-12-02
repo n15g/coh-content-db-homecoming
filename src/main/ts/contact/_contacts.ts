@@ -35,6 +35,7 @@ import { BuckSalinger } from './buck-salinger'
 import { CadaoKestrel } from './cadao-kestrel'
 import { CainRoyce } from './cain-royce'
 import { CalvinScottPraetorian } from './calvin-scott-praetorian'
+import { CandyKeeper } from './candy-keeper'
 import { CaptainJamesHarlan } from './captain-james-harlan'
 import { CaptainMako } from './captain-mako'
 import { ChanceMcKnight } from './chance-mcknight'
@@ -282,6 +283,7 @@ export const CONTACTS: ContactData[] = [
   CadaoKestrel,
   CainRoyce,
   CalvinScottPraetorian,
+  CandyKeeper,
   CaptainJamesHarlan,
   CaptainMako,
   ChanceMcKnight,

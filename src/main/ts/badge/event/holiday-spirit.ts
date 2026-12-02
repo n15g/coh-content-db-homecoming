@@ -1,4 +1,5 @@
-import { BadgeData } from 'coh-content-db'
+import { BadgeData, contactLink } from 'coh-content-db'
+import { CandyKeeper } from '../../contact/candy-keeper'
 
 export const HolidaySpirit: BadgeData = {
   type: 'event',
@@ -15,7 +16,7 @@ export const HolidaySpirit: BadgeData = {
     { alignment: 'hero', value: 'Arachnos tried to ruin the holidays, but you have done your best to stop them.' },
     { alignment: 'villain', value: `Bah humbug! You've done your best to disrupt the holidays over in Paragon City.` },
   ],
-  acquisition: 'Purchase from the Candy Keeper for 25 Candy Canes and 30,000 inf.',
+  acquisition: `Purchase from the ${contactLink(CandyKeeper)} for 25 Candy Canes and 30,000 inf.`,
   links: [
     { title: 'Holiday Spirit Badge', href: 'https://homecoming.wiki/wiki/Holiday_Spirit_Badge' },
     { title: 'Scrooge Badge', href: 'https://homecoming.wiki/wiki/Scrooge_Badge' },

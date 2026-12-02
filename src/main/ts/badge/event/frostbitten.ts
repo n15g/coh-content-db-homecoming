@@ -1,4 +1,5 @@
-import { BadgeData } from 'coh-content-db'
+import { BadgeData, contactLink } from 'coh-content-db'
+import { CandyKeeper } from '../../contact/candy-keeper'
 
 export const Frostbitten: BadgeData = {
   type: 'event',
@@ -12,7 +13,7 @@ export const Frostbitten: BadgeData = {
     { alignment: 'hero', value: `You have spent time in Paragon City during the winter and have felt winter's bite.` },
     { alignment: 'villain', value: `You have spent time in Rogue Isles during the winter and have felt winter's bite.` },
   ],
-  acquisition: 'Purchase from the Candy Keeper for 25 Candy Canes and 30,000 inf.',
+  acquisition: `Purchase from the ${contactLink(CandyKeeper)} for 25 Candy Canes and 30,000 inf.`,
   links: [
     { title: 'Frostbitten Badge', href: 'https://homecoming.wiki/wiki/Frostbitten_Badge' },
   ],

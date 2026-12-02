@@ -1,4 +1,5 @@
-import { BadgeData } from 'coh-content-db'
+import { BadgeData, contactLink } from 'coh-content-db'
+import { CandyKeeper } from '../../contact/candy-keeper'
 
 export const MasterArtisan: BadgeData = {
   type: 'invention',
@@ -10,7 +11,7 @@ export const MasterArtisan: BadgeData = {
   morality: 'all',
   badgeText: 'You have created 100 inventions, justifying your title of Master Artisan.',
   acquisition: 'Craft 100 items in the Invention System or Supergroup Base system.',
-  notes: `This includes anything craftable on Invention Worktables, Base Worktables, and Empowerment Stations (including Empowerment Buffs), as well as special crafting such as the Vanguard Crafting Table and Candy Keeper.`,
+  notes: `This includes anything craftable on Invention Worktables, Base Worktables, and Empowerment Stations (including Empowerment Buffs), as well as special crafting such as the Vanguard Crafting Table and ${contactLink(CandyKeeper)}.`,
   links: [
     { title: 'Master Artisan Badge', href: 'https://homecoming.wiki/wiki/Master_Artisan_Badge' },
   ],

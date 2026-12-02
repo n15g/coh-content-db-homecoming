@@ -1,4 +1,5 @@
-import { BadgeData } from 'coh-content-db'
+import { BadgeData, contactLink } from 'coh-content-db'
+import { CandyKeeper } from '../../contact/candy-keeper'
 
 export const Festive: BadgeData = {
   type: 'event',
@@ -9,7 +10,7 @@ export const Festive: BadgeData = {
   releaseDate: '2012-11-30',
   morality: 'all',
   badgeText: 'You celebrated the winter season during the annual Winter Event.',
-  acquisition: `Purchase from the Candy Keeper for 25 Candy Canes and 30,000 inf.`,
+  acquisition: `Purchase from the ${contactLink(CandyKeeper)} for 25 Candy Canes and 30,000 inf.`,
   links: [
     { title: 'Festive Badge', href: 'https://homecoming.wiki/wiki/Festive_Badge' },
   ],

@@ -1,4 +1,5 @@
-import { BadgeData } from 'coh-content-db'
+import { BadgeData, contactLink } from 'coh-content-db'
+import { CandyKeeper } from '../../contact/candy-keeper'
 
 export const Snowbound: BadgeData = {
   type: 'event',
@@ -9,7 +10,7 @@ export const Snowbound: BadgeData = {
   releaseDate: '2020-11-26',
   morality: 'all',
   badgeText: 'The snow outside made it very cozy inside during the annual Winter Event.',
-  acquisition: `Purchase from the Candy Keeper for 25 Candy Canes and 30,000 inf.`,
+  acquisition: `Purchase from the ${contactLink(CandyKeeper)} for 25 Candy Canes and 30,000 inf.`,
   links: [
     { title: 'Snowbound Badge', href: 'https://homecoming.wiki/wiki/Snowbound_Badge' },
   ],
