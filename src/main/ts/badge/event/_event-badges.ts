@@ -109,6 +109,7 @@ import { WinterWeathered } from './winter-weathered'
 import { Icebreaker } from './icebreaker'
 import { VeryNaughty } from './very-naughty'
 import { Exuberant } from './exuberant'
+import { SnowAngel } from './snow-angel'
 
 export const EVENT_BADGES: BadgeData[] = [
   Celebrant,
@@ -207,6 +208,7 @@ export const EVENT_BADGES: BadgeData[] = [
   HomeForTheHolidays,
   Hypothermia,
   WinterWeathered,
+  SnowAngel,
   ColdWarrior,
   FrozenFury,
   HolidaySpirit,
