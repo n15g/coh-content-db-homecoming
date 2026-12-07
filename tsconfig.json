@@ -7,6 +7,6 @@
     "strict": true,
     "skipLibCheck": true,
     "resolveJsonModule": true,
-    "types": ["jest"]
+    "types": ["vitest/globals"]
   }
 }
