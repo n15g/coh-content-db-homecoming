@@ -33,7 +33,7 @@
   "scripts": {
     "build": "rollup --config",
     "lint": "eslint",
-    "test": "jest --coverage",
+    "test": "vitest run --coverage",
     "typecheck": "tsc --noEmit",
     "validate": "npm run lint && npm run typecheck && npm run test && npm run build",
     "push": "git push && git push --tags",
@@ -44,24 +44,23 @@
   "devDependencies": {
     "@rollup/plugin-replace": "^6.0.3",
     "@stylistic/eslint-plugin": "^5.10.0",
-    "@types/jest": "^30.0.0",
     "@types/valid-url": "^1.0.7",
     "@typescript-eslint/rule-tester": "^8.67.0",
     "@typescript-eslint/utils": "^8.67.0",
+    "@vitest/coverage-v8": "5.1.2",
     "efate": "^1.5.1",
     "eslint": "^10.8.1",
     "eslint-plugin-unicorn": "^73.0.0",
     "globals": "^17.9.0",
-    "jest": "^30.4.2",
     "jiti": "^2.7.0",
     "rollup": "^4.62.4",
     "rollup-plugin-dts": "^6.5.1",
     "rollup-plugin-esbuild": "^6.2.1",
-    "ts-jest": "^29.4.12",
     "ts-mockito": "^2.6.1",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.67.0",
-    "valid-url": "^1.0.9"
+    "valid-url": "^1.0.9",
+    "vitest": "5.1.2"
   },
   "dependencies": {
     "coh-content-db": "^2.3.0"
